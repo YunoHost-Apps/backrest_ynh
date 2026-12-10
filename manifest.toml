@@ -7,7 +7,7 @@ name = "Backrest"
 description.en = "Web UI and orchestrator for Restic backup"
 description.fr = "Interface Web et orchestrateur pour la sauvegarde Restic"
 
-version = "1.14.1~ynh1"
+version = "1.15.0~ynh1"
 
 maintainers = ["DeMiro5001"]
 
@@ -48,10 +48,10 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/garethgeorge/backrest/releases/download/v1.14.1/backrest_Linux_x86_64.tar.gz"
-    amd64.sha256 = "acc7835a9c55b3d254f0fa285cacbe87ac912cb7e069d0211924838020e6921c"
-    arm64.url = "https://github.com/garethgeorge/backrest/releases/download/v1.14.1/backrest_Linux_arm64.tar.gz"
-    arm64.sha256 = "b53718cd6e042e7d99538cb652968ab966a5c53fabd556785648ceb13320a320"
+    amd64.url = "https://github.com/garethgeorge/backrest/releases/download/v1.15.0/backrest_Linux_x86_64.tar.gz"
+    amd64.sha256 = "f7d6b8e9ca2daca3fc27a344a2446acca3f673cd2808ac23271fd920ee68d07b"
+    arm64.url = "https://github.com/garethgeorge/backrest/releases/download/v1.15.0/backrest_Linux_arm64.tar.gz"
+    arm64.sha256 = "fc8505b3e4b0409d5202249c436cc1f43c47bca2999f5a89237cb34bce27b4ad"
     in_subdir = false
 
     autoupdate.strategy = "latest_github_release"
